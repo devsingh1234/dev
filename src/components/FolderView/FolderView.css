@@ -1,0 +1,32 @@
+.folder-view {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 15px;
+    padding: 10px;
+}
+
+.folder-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: default;
+    transition: background 0.2s;
+}
+
+.folder-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.item-icon {
+    font-size: 40px;
+}
+
+.item-name {
+    font-size: 13px;
+    color: white;
+    text-align: center;
+    word-break: break-word;
+}

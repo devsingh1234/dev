@@ -1,0 +1,41 @@
+.menubar {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: var(--z-menubar);
+    color: var(--mac-text);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.menubar-left,
+.menubar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu-item {
+    cursor: default;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.menu-item:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.apple-icon {
+    font-size: 18px;
+    padding-bottom: 4px;
+}
+
+.bold {
+    font-weight: 700;
+}
